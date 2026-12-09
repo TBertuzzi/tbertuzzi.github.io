@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bertuzzi.com.br/sitemap.xml
